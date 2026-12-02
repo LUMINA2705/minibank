@@ -60,7 +60,7 @@ import jakarta.persistence.Version;
 		@Column(name = "created_at", nullable = false, updatable = false)
 		private Instant createdAt;
 		
-		@Column(name = "updated_at", updatable = false)
+		@Column(name = "updated_at", nullable  = false)
 		private Instant updatedAt;
 		
 		
@@ -103,6 +103,11 @@ import jakarta.persistence.Version;
 		public TransferStatus getStatus() {
 			return status;
 		}
+		
+		public String getFailureReason() {      
+			return failureReason;
+		}
+
 
 		public Instant getCreatedAt() {
 			return createdAt;

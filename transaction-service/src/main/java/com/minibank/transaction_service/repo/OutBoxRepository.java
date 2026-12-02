@@ -1,4 +1,4 @@
-package com.minibank.transaction_service;
+package com.minibank.transaction_service.repo;
 
 import java.util.List;
 import java.util.UUID;
