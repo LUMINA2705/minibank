@@ -9,7 +9,7 @@ import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.minibank.transaction_service.repo.OutBoxRepository;
+import com.minibank.transaction_service.repository.OutBoxRepository;
 
 @Component
 public class OutboxRelay {

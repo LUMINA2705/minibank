@@ -16,7 +16,7 @@ import com.minibank.transaction_service.messaging.AccountCommand;
 import com.minibank.transaction_service.messaging.CommandType;
 import com.minibank.transaction_service.messaging.OutboxWriter;
 import com.minibank.transaction_service.messaging.Topics;
-import com.minibank.transaction_service.repo.TransferRepository;
+import com.minibank.transaction_service.repository.TransferRepository;
 
 @Service
 public class TransferService {

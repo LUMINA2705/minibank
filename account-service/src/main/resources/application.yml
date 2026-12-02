@@ -10,8 +10,13 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5433/accountdb
     username: postgres
-    password: 1716
+    password: ${DB_PASSWORD:1716}
   jpa:
     open-in-view: false
     hibernate:
       ddl-auto: validate
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: account-service
+      auto-offset-reset: earliest

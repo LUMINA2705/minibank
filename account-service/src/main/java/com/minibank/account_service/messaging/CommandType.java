@@ -4,3 +4,4 @@ public enum CommandType {
 
 	DEBIT, CREDIT, REFUND
 }
+

@@ -56,7 +56,13 @@ public class Account {
 
 	protected Account() {
 	}
-
+	public void refund(BigDecimal amount) {
+	    if (amount == null || amount.compareTo(BigDecimal.ZERO) <= 0) {
+	        throw new BusinessRuleException("INVALID_AMOUNT", "Amount must be greater than 0");
+	    }
+	    balance = balance.add(amount);    // no ACTIVE check, on purpose
+	}
+	
 	public static Account open(String accountNumber, String customerId, AccountType type, BigDecimal initialDeposit) {
 		Account account = new Account();
 		account.id = UUID.randomUUID();

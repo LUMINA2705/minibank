@@ -13,6 +13,7 @@ public record AccountReply(
 		UUID transferId,
 		CommandType commandType,
 		boolean success,
+		String failureReason,
 		Instant occurredAt){
 
 }

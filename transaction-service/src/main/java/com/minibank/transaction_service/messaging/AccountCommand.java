@@ -14,7 +14,7 @@ public record AccountCommand(
 		CommandType type,
 		UUID accountId,
 		BigDecimal amount,
-		Instant occuredAt){
+		Instant occurredAt){
 
 
 }

@@ -17,6 +17,9 @@ spring:
       ddl-auto: validate
   kafka:
     bootstrap-servers: localhost:9092
+    consumer:
+      group-id: transaction-service
+      auto-offset-reset: earliest
   mvc:
     problemdetails:
       enabled: true
