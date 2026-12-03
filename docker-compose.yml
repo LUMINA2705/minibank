@@ -5,7 +5,11 @@ services:
     container_name: minibank-redis
     ports:
       - "6379:6379"
-
+  mongo:
+    image: mongo:8
+    container_name: minibank-mongo
+    ports:
+      - "27017:27017"
   kafka:
     image: apache/kafka:3.9.1
     container_name: minibank-kafka

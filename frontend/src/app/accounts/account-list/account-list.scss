@@ -1,0 +1,12 @@
+:host { display: block; padding: 24px; font-family: system-ui, sans-serif; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 10px 12px; border-bottom: 1px solid #e5e5e5; text-align: left; }
+th { background: #f6f7f9; font-weight: 600; }
+.right { text-align: right; }
+.error { color: #b3261e; }
+
+.status { padding: 2px 8px; border-radius: 10px; font-size: 12px; }
+.status.ACTIVE { background: #e6f4ea; color: #1e6b34; }
+.status.FROZEN { background: #e8f0fe; color: #1a4fa0; }
+.status.CLOSED { background: #f1f1f1; color: #666; }
