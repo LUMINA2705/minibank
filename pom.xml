@@ -18,6 +18,7 @@
 	<name>minibank-parent</name>
 
 	<modules>
+		<module>api-gateway</module>
 		<module>account-service</module>
 		<module>transaction-service</module>
 
